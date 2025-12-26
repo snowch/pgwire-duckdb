@@ -16,5 +16,6 @@ tokio = { version = "1", features = ["full"] }
 default = []
 bundled = ["duckdb/bundled"]
 
-[[example]]
-name = "duckdb"
+[[bin]]
+name = "adbc"
+path = "src/bin/adbc.rs"
